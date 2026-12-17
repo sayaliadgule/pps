@@ -3,9 +3,13 @@ welcome to my repository for the programming through problem solving (pps) cours
 
 # Student Details
 . Student Name : Sayali Adgule
+
 . Roll Number  : 03
+
 . Course name  : programming through problem solving (pps)
+
 . Branch : First year CSE data science
+
 . Academic year : 2026 - 2027
 
 # Repository Structure
